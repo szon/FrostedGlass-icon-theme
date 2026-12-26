@@ -1,0 +1,15 @@
+{
+  "uuid": "frostedglass-dynamic-icons@frostedglass",
+  "name": "FrostedGlass dynamic icons",
+  "description": "FrostedGlass icons that change while an app is running: Files opens its folder, Camera turns its LED green. Uses the \"<icon>-running\" variants from the FrostedGlass icon theme.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 1
+}

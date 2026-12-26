@@ -1,0 +1,5 @@
+# name|description
+search-grid|A search field above two rows of three tile shapes (default)
+rocket|Chubby rocket with a flame – colorful in the dock (if supported), a rocket symbol elsewhere
+squircle|3×3 grid of FrostedGlass tile shapes
+dots|3×3 grid of dots

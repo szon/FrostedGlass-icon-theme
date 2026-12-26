@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><defs>
+<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#9CA3AF"/></linearGradient>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B5563"/><stop offset="1" stop-color="#1F2937"/></linearGradient>
+<linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE064"/><stop offset="0.3" stop-color="#FF7EC4"/><stop offset="0.6" stop-color="#6DB2FF"/><stop offset="1" stop-color="#57FA92"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFDBFE"/><stop offset="0.5" stop-color="#3791FF"/><stop offset="1" stop-color="#A78FFF"/></linearGradient>
+<linearGradient id="sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#59A5FF"/><stop offset="1" stop-color="#074BD4"/></linearGradient>
+<linearGradient id="bgreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#57FA92"/><stop offset="1" stop-color="#049138"/></linearGradient>
+<linearGradient id="bblue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#59A5FF"/><stop offset="1" stop-color="#074BD4"/></linearGradient>
+<linearGradient id="bred" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7E7E"/><stop offset="1" stop-color="#D30B0B"/></linearGradient>
+<linearGradient id="bgrey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CBD5E1"/><stop offset="1" stop-color="#64748B"/></linearGradient>
+<linearGradient id="bpink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B98"/><stop offset="1" stop-color="#E00544"/></linearGradient>
+<linearGradient id="bviolet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E94FF"/><stop offset="1" stop-color="#1E10F7"/></linearGradient>
+<filter id="ds" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2.4" stdDeviation="2.6" flood-color="#141830" flood-opacity="0.30"/></filter>
+</defs><rect x="12" y="36" width="104" height="56" rx="14" fill="url(#m)" filter="url(#ds)"/><rect x="12.75" y="36.75" width="102.5" height="54.5" rx="13.3" fill="none" stroke="#fff" stroke-opacity="0.8" stroke-width="1.5"/><path d="M28 72 H70" stroke="#4B5563" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/><circle cx="98" cy="72" r="4.5" fill="#19BE43"/><circle cx="100" cy="98" r="20" fill="url(#bblue)" filter="url(#ds)"/><circle cx="100" cy="98" r="19.2" fill="none" stroke="#fff" stroke-opacity="0.7" stroke-width="1.6"/><g color="#FFFFFF" transform="translate(100 98) scale(1.25)"><circle r="11" fill="none" stroke="currentColor" stroke-width="2.8"/><ellipse rx="4.8" ry="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M-11 0 H11" stroke="currentColor" stroke-width="2.4"/></g></svg>
