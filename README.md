@@ -1,6 +1,6 @@
 # FrostedGlass 6.0.56: frosted milky-glass icon theme for GNOME
 
-https://claude.ai/artifact/QpVMkkxsiGkGsXZZL3ep8A#foldery
+https://claude.ai/artifact/QpVMkkxsiGkGsXZZL3ep8A#top
 
 An icon theme for Ubuntu 26.10 (GNOME 51). Every app icon is a
 frosted, milky-glass tile: no glossy reflection, a fine grain, a soft glow along the edges,
