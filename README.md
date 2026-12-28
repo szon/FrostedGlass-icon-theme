@@ -1,4 +1,4 @@
-# FrostedGlass 6.0.56: frosted milky-glass icon theme for GNOME
+# FrostedGlass 6.0.57: frosted milky-glass icon theme for GNOME
 
 https://claude.ai/artifact/QpVMkkxsiGkGsXZZL3ep8A#top
 
@@ -15,8 +15,8 @@ their logo on a FrostedGlass tile.
 ## Installation
 
 ```bash
-tar xf frostedglass-icon-theme-6.0.56.tar.gz
-cd frostedglass-icon-theme-6.0.56
+tar xf frostedglass-icon-theme-6.0.57.tar.gz
+cd frostedglass-icon-theme-6.0.57
 ./install.sh
 ```
 
@@ -122,7 +122,7 @@ This needs python3 with GdkPixbuf (present in every Ubuntu).
   Okular, Kate…) and popular third-party apps (browsers, messengers, graphics and video
   editors, system tools, AI assistants). Icon names include deb, Flatpak and Snap
   versions and older names.
-- Icons for Phonelane (`io.github.szon.Phonelane`), Instalator (`io.github.szon.Instalator`)
+- Icons for GenOffice (`genoffice`), Phonelane (`io.github.szon.Phonelane`), Instalator (`io.github.szon.Instalator`)
   and Liftpane (`io.github.szon.Liftpane`, plus `io.github.szon.Liftpane-down`).
 
 Some icons of third-party apps use their logo shapes redrawn in the FrostedGlass style
